@@ -13,7 +13,7 @@ https://privacy.rangawak.workers.dev/
 privacy-site/
 ├── public/                              ← everything here is deployed
 │   ├── index_.html                      list of all policies (renamed so the bare domain shows no index)
-│   └── com.rangawak.dimme_privacy.html  DimMe
+│   └── dimme_privacy.html               DimMe
 ├── template_privacy.html                starting point for a new app (not deployed)
 ├── wrangler.jsonc                       Cloudflare deploy config (serves public/)
 └── README.md
@@ -23,11 +23,11 @@ privacy-site/
 
 | App | Package | Privacy URL |
 |---|---|---|
-| DimMe | com.rangawak.dimme | https://privacy.rangawak.workers.dev/com.rangawak.dimme_privacy |
+| DimMe | com.rangawak.dimme | https://privacy.rangawak.workers.dev/dimme_privacy |
 
 ## Add a new app
 
-1. Copy `template_privacy.html` to `public/<package>_privacy.html`.
+1. Copy `template_privacy.html` to `public/<appname>_privacy.html` (lowercase app name, e.g. `dimme_privacy.html`).
 2. Replace `{{APP_NAME}}` and `{{DATE}}`, fix the data/permission sections, delete the TEMPLATE comment.
 3. Add a link in `public/index_.html` and a row in the table above.
 4. Commit and push to `main`; Cloudflare deploys automatically (watch Workers & Pages → `privacy` → Deployments).
@@ -40,4 +40,4 @@ privacy-site/
 - Never rename a file a Play listing already points to.
 - Bad deploy: `privacy` → Deployments → roll back, or `git revert` and push.
 
-The DimMe page also lives in the DimMe repo at `docs/com.rangawak.dimme_privacy.html`; keep both in sync if it changes.
+The DimMe page also lives in the DimMe repo at `docs/dimme_privacy.html`; keep both in sync if it changes.
