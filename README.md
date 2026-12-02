@@ -10,7 +10,7 @@ https://privacy.rangawak.workers.dev/
 ```
 privacy-site/
 ├── public/                              ← upload THIS folder
-│   ├── index.html                       list of all policies
+│   ├── index_.html                      list of all policies (renamed so the bare domain shows no index)
 │   └── com.rangawak.dimme_privacy.html  DimMe
 ├── template_privacy.html                starting point for a new app (not uploaded)
 └── README.md
@@ -26,7 +26,7 @@ privacy-site/
 
 1. Copy `template_privacy.html` to `public/<package>_privacy.html`.
 2. Replace `{{APP_NAME}}` and `{{DATE}}`, fix the data/permission sections, delete the TEMPLATE comment.
-3. Add a link in `public/index.html` and a row in the table above.
+3. Add a link in `public/index_.html` and a row in the table above.
 4. Cloudflare → Workers & Pages → `privacy` → upload a new version with the **whole `public/` folder**.
 5. Open the new URL and the existing ones to check they all load.
 
