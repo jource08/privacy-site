@@ -1,0 +1,9 @@
+{
+  // Must match the existing Worker name in Cloudflare (Workers Builds rejects a mismatch).
+  "name": "privacy",
+  "compatibility_date": "2025-12-01",
+  // Static files only, no Worker script. Everything in public/ is served from the site root.
+  "assets": {
+    "directory": "./public"
+  }
+}
