@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<!-- TEMPLATE: replace {{APP_NAME}} and {{DATE}}, then rewrite "Data stored on your device" and "Permissions" for the app.
+     If the app has internet, ads, analytics or accounts, the Summary and Third parties sections must change too. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{APP_NAME}} Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --bg: #fff; --fg: #1b1b1f; --muted: #5f5f6b; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #121214; --fg: #e6e6ea; --muted: #a0a0ab; } }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 28px 0 8px; }
+  .muted { color: var(--muted); }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>{{APP_NAME}} Privacy Policy</h1>
+  <p class="muted">Last updated: {{DATE}}</p>
+
+  <h2>Summary</h2>
+  <p>{{APP_NAME}} does not collect, store on any server, or share any personal or device data.
+     The app has no internet permission and cannot send data off your device.</p>
+
+  <h2>Data stored on your device</h2>
+  <p>Your settings (brightness, filter, colors and schedule) are stored only on your device.
+     If Android backup is turned on, Android may include these settings in your device backup.
+     That backup is handled by Android and Google, not by {{APP_NAME}}, and {{APP_NAME}} never has access to it.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>Display over other apps</strong>: to draw the dimming layer on top of the screen.</li>
+    <li><strong>Foreground service and notifications</strong>: to keep dimming running, show its status
+        with Pause and Turn off buttons, and send the optional evening reminder.</li>
+    <li><strong>Run at startup</strong>: to resume dimming or the schedule after a restart.</li>
+  </ul>
+
+  <h2>Third parties</h2>
+  <p>{{APP_NAME}} contains no ads, no analytics and no third-party tracking libraries.</p>
+
+  <h2>Children</h2>
+  <p>{{APP_NAME}} is not directed at children and collects no data from anyone.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:rangawak.dev@gmail.com">rangawak.dev@gmail.com</a></p>
+</main>
+</body>
+</html>
